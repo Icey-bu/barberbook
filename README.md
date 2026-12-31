@@ -20,7 +20,7 @@ The application initializes a **new local PostgreSQL-compatible demo database** 
 
 - Customer: /b/studio-north (choose service → date/time → contact details → confirm).
 - Barber: /dashboard (appointments, cancellation, completed/no-show, clients, service pricing, working hours, public profile).
-- Platform owner: /admin (businesses and counts, create an isolated workspace assigned to an existing fictional account).
+- Platform owner: /admin (businesses and counts, create an isolated workspace assigned to an existing fictional account; use Booking link / QR to copy the public link and download a PNG). Draft links do not accept bookings yet; loopback links and QR codes are only for local testing. Hosted QR codes use BARBERBOOK_APP_ORIGIN; set it to the intended HTTPS booking origin. Do not change a distributed slug or domain without keeping its old URL working.
 
 Use a new folder for v2; don't reuse an old .env.local with legacy Supabase credentials. To reset demo data, stop the server and rename .barberbook-demo to .barberbook-demo-old, then restart.
 
