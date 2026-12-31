@@ -34,3 +34,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local demo data; never commit customer information or secrets
+.barberbook-demo/
+*.tsbuildinfo
+.env*
+!.env.example
